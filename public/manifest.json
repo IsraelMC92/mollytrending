@@ -1,0 +1,17 @@
+{
+  "name": "MOLLYTRENDING",
+  "short_name": "MOLLYTREND",
+  "description": "Sistema de gestión de inventario y punto de venta",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#F8B3A8",
+  "background_color": "#F0EAE1",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
